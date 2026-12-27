@@ -62,3 +62,4 @@ Copy the corrupt DOCX to a separate working folder before you touch anything, ev
 Stellar Repair For Word is a product of Stellar Data Recovery, and Word and DOCX are trademarks of Microsoft. Recovery results depend on the level of damage in the original file, so keep backups of documents you cannot afford to lose.
 
 <!-- m:1e1e4bbf1b -->
+
